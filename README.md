@@ -24,7 +24,7 @@ pip install unstructured_inference
 
 ## الكلمات اللي بتضيفها
 
-**187 عنصراً عربياً** (الدوال: 150، الثوابت: 37).
+**184 عنصراً عربياً** (الدوال: 149، الثوابت: 35).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -123,8 +123,6 @@ pip install unstructured_inference
 | `ونستروكتوريد_ينفيرينك_وتيلس_ستريب_تاجس` | `unstructured_inference.utils.strip_tags` | دالة |
 | `ونستروكتوريد_ينفيرينك_وتيلس_كسول_قاموس` | `unstructured_inference.utils.LazyDict` | دالة |
 | `ونستروكتوريد_ينفيرينك_وتيلس_كسول_يفالوات_معلومات` | `unstructured_inference.utils.LazyEvaluateInfo` | دالة |
-| `ونستروكتوريد_ينفيرينك_ينفيرينك_بدف_يماج_بدف_ريندير_تو_لارج_خطأ` | `unstructured_inference.inference.pdf_image.PdfRenderTooLargeError` | دالة |
-| `ونستروكتوريد_ينفيرينك_ينفيرينك_بدف_يماج_كونفيرت_بدف_إلى_يماج` | `unstructured_inference.inference.pdf_image.convert_pdf_to_image` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_باج_لياوت` | `unstructured_inference.inference.layout.PageLayout` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_باج_لياوت_انوتات` | `unstructured_inference.inference.layout.PageLayout.annotate` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_باج_لياوت_جلب_يليمينتس_وسينج_يماج_يكستراكتيون` | `unstructured_inference.inference.layout.PageLayout.get_elements_using_image_extraction` | دالة |
@@ -137,6 +135,7 @@ pip install unstructured_inference
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_دوكومينت_لياوت_فروم_باجيس` | `unstructured_inference.inference.layout.DocumentLayout.from_pages` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_دوكومينت_لياوت_فروم_ملف` | `unstructured_inference.inference.layout.DocumentLayout.from_file` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_دوكومينت_لياوت_فروم_يماج_ملف` | `unstructured_inference.inference.layout.DocumentLayout.from_image_file` | دالة |
+| `ونستروكتوريد_ينفيرينك_لياوت_كونفيرت_بدف_إلى_يماج` | `unstructured_inference.inference.layout.convert_pdf_to_image` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_تابل_سيلس_إلى_داتافرام` | `unstructured_inference.inference.layoutelement.table_cells_to_dataframe` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_تقاطع_اريس_بيتوين_كوردس` | `unstructured_inference.inference.layoutelement.intersection_areas_between_coords` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_سيبارات` | `unstructured_inference.inference.layoutelement.separate` | دالة |
@@ -179,7 +178,6 @@ pip install unstructured_inference
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_يليمينتس_يمبيديد_نص_ريجيون` | `unstructured_inference.inference.elements.EmbeddedTextRegion` | دالة |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_يليمينتس_ينتيرسيكتيونس` | `unstructured_inference.inference.elements.intersections` | دالة |
 | `ونستروكتوريد_ينفيرينك_كونستانتس_FULL_PAGE_ريجيون_ثريشولد` | `unstructured_inference.constants.FULL_PAGE_REGION_THRESHOLD` | ثابت |
-| `ونستروكتوريد_ينفيرينك_كونستانتس_PDF_بوينتس_PER_INCH` | `unstructured_inference.constants.PDF_POINTS_PER_INCH` | ثابت |
 | `ونستروكتوريد_ينفيرينك_كونستانتس_تيسيراكت_TEXT_هيغت` | `unstructured_inference.constants.TESSERACT_TEXT_HEIGHT` | ثابت |
 | `ونستروكتوريد_ينفيرينك_كونستانتس_يليمينت_نوع_CHECK_BOX_تشيكيد` | `unstructured_inference.constants.ElementType.CHECK_BOX_CHECKED` | ثابت |
 | `ونستروكتوريد_ينفيرينك_كونستانتس_يليمينت_نوع_CHECK_BOX_ونتشيكيد` | `unstructured_inference.constants.ElementType.CHECK_BOX_UNCHECKED` | ثابت |
@@ -213,5 +211,4 @@ pip install unstructured_inference
 | `ونستروكتوريد_ينفيرينك_موديلس_أساس_افتراضي_MODEL` | `unstructured_inference.models.base.DEFAULT_MODEL` | ثابت |
 | `ونستروكتوريد_ينفيرينك_موديلس_تابليس_افتراضي_MODEL` | `unstructured_inference.models.tables.DEFAULT_MODEL` | ثابت |
 | `ونستروكتوريد_ينفيرينك_موديلس_ديتيكترون_2_ونكس_هوجينجفاك_HUB_CACHE` | `unstructured_inference.models.detectron2onnx.HUGGINGFACE_HUB_CACHE` | ثابت |
-| `ونستروكتوريد_ينفيرينك_ينفيرينك_بدف_يماج_PDF_بوينتس_PER_INCH` | `unstructured_inference.inference.pdf_image.PDF_POINTS_PER_INCH` | ثابت |
 | `ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_يبسيلون_AREA` | `unstructured_inference.inference.layoutelement.EPSILON_AREA` | ثابت |
