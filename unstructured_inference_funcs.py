@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة unstructured_inference لـ APL.
 
-مكتبة unstructured_inference للغة APL.
+مكتبة unstructured_inference — مكتبة unstructured_inference للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية unstructured_inference، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -104,8 +104,6 @@ UNSTRUCTURED_INFERENCE_FUNCS = {
     "ونستروكتوريد_ينفيرينك_وتيلس_ستريب_تاجس": "unstructured_inference.utils.strip_tags",
     "ونستروكتوريد_ينفيرينك_وتيلس_كسول_قاموس": "unstructured_inference.utils.LazyDict",
     "ونستروكتوريد_ينفيرينك_وتيلس_كسول_يفالوات_معلومات": "unstructured_inference.utils.LazyEvaluateInfo",
-    "ونستروكتوريد_ينفيرينك_ينفيرينك_بدف_يماج_بدف_ريندير_تو_لارج_خطأ": "unstructured_inference.inference.pdf_image.PdfRenderTooLargeError",
-    "ونستروكتوريد_ينفيرينك_ينفيرينك_بدف_يماج_كونفيرت_بدف_إلى_يماج": "unstructured_inference.inference.pdf_image.convert_pdf_to_image",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_باج_لياوت": "unstructured_inference.inference.layout.PageLayout",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_باج_لياوت_انوتات": "unstructured_inference.inference.layout.PageLayout.annotate",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_باج_لياوت_جلب_يليمينتس_وسينج_يماج_يكستراكتيون": "unstructured_inference.inference.layout.PageLayout.get_elements_using_image_extraction",
@@ -118,6 +116,7 @@ UNSTRUCTURED_INFERENCE_FUNCS = {
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_دوكومينت_لياوت_فروم_باجيس": "unstructured_inference.inference.layout.DocumentLayout.from_pages",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_دوكومينت_لياوت_فروم_ملف": "unstructured_inference.inference.layout.DocumentLayout.from_file",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوت_دوكومينت_لياوت_فروم_يماج_ملف": "unstructured_inference.inference.layout.DocumentLayout.from_image_file",
+    "ونستروكتوريد_ينفيرينك_لياوت_كونفيرت_بدف_إلى_يماج": "unstructured_inference.inference.layout.convert_pdf_to_image",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_تابل_سيلس_إلى_داتافرام": "unstructured_inference.inference.layoutelement.table_cells_to_dataframe",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_تقاطع_اريس_بيتوين_كوردس": "unstructured_inference.inference.layoutelement.intersection_areas_between_coords",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_سيبارات": "unstructured_inference.inference.layoutelement.separate",
@@ -163,7 +162,6 @@ UNSTRUCTURED_INFERENCE_FUNCS = {
 
 UNSTRUCTURED_INFERENCE_CONSTS = {
     "ونستروكتوريد_ينفيرينك_كونستانتس_FULL_PAGE_ريجيون_ثريشولد": "unstructured_inference.constants.FULL_PAGE_REGION_THRESHOLD",
-    "ونستروكتوريد_ينفيرينك_كونستانتس_PDF_بوينتس_PER_INCH": "unstructured_inference.constants.PDF_POINTS_PER_INCH",
     "ونستروكتوريد_ينفيرينك_كونستانتس_تيسيراكت_TEXT_هيغت": "unstructured_inference.constants.TESSERACT_TEXT_HEIGHT",
     "ونستروكتوريد_ينفيرينك_كونستانتس_يليمينت_نوع_CHECK_BOX_تشيكيد": "unstructured_inference.constants.ElementType.CHECK_BOX_CHECKED",
     "ونستروكتوريد_ينفيرينك_كونستانتس_يليمينت_نوع_CHECK_BOX_ونتشيكيد": "unstructured_inference.constants.ElementType.CHECK_BOX_UNCHECKED",
@@ -197,16 +195,15 @@ UNSTRUCTURED_INFERENCE_CONSTS = {
     "ونستروكتوريد_ينفيرينك_موديلس_أساس_افتراضي_MODEL": "unstructured_inference.models.base.DEFAULT_MODEL",
     "ونستروكتوريد_ينفيرينك_موديلس_تابليس_افتراضي_MODEL": "unstructured_inference.models.tables.DEFAULT_MODEL",
     "ونستروكتوريد_ينفيرينك_موديلس_ديتيكترون_2_ونكس_هوجينجفاك_HUB_CACHE": "unstructured_inference.models.detectron2onnx.HUGGINGFACE_HUB_CACHE",
-    "ونستروكتوريد_ينفيرينك_ينفيرينك_بدف_يماج_PDF_بوينتس_PER_INCH": "unstructured_inference.inference.pdf_image.PDF_POINTS_PER_INCH",
     "ونستروكتوريد_ينفيرينك_ينفيرينك_لياوتيليمينت_يبسيلون_AREA": "unstructured_inference.inference.layoutelement.EPSILON_AREA",
 }
 
-IMPORT_MODULES = ['unstructured_inference', 'unstructured_inference.config', 'unstructured_inference.constants', 'unstructured_inference.inference.elements', 'unstructured_inference.inference.layout', 'unstructured_inference.inference.layoutelement', 'unstructured_inference.inference.pdf_image', 'unstructured_inference.logger', 'unstructured_inference.math', 'unstructured_inference.models.base', 'unstructured_inference.models.detectron2onnx', 'unstructured_inference.models.eval', 'unstructured_inference.models.table_postprocess', 'unstructured_inference.models.tables', 'unstructured_inference.models.unstructuredmodel', 'unstructured_inference.models.yolox', 'unstructured_inference.utils', 'unstructured_inference.visualize']
+IMPORT_MODULES = ['unstructured_inference', 'unstructured_inference.config', 'unstructured_inference.constants', 'unstructured_inference.inference.elements', 'unstructured_inference.inference.layout', 'unstructured_inference.inference.layoutelement', 'unstructured_inference.logger', 'unstructured_inference.math', 'unstructured_inference.models.base', 'unstructured_inference.models.detectron2onnx', 'unstructured_inference.models.eval', 'unstructured_inference.models.table_postprocess', 'unstructured_inference.models.tables', 'unstructured_inference.models.unstructuredmodel', 'unstructured_inference.models.yolox', 'unstructured_inference.utils', 'unstructured_inference.visualize']
 IMPORT_CHECK = r"(?<![\w.])(?:unstructured_inference)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 UNSTRUCTURED_INFERENCE_HELP = [
-    "# unstructured_inference - مكتبة unstructured_inference للغة APL",
+    "# unstructured_inference - مكتبة unstructured_inference — مكتبة unstructured_inference للغة APL للغة APL",
 ]
 
 _UNSTRUCTURED_INFERENCE_TOKEN = re.compile(
