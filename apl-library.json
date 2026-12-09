@@ -1,20 +1,20 @@
 {
-  "name": "unstructured_inference",
-  "package": "unstructured_inference",
-  "version": "1.0.0",
-  "title": "مكتبة unstructured_inference — مكتبة unstructured_inference للغة APL للغة APL",
-  "description": "مكتبة unstructured_inference للغة APL. كلمات عربية للغة APL تلف حزمة unstructured_inference.",
-  "entry": "unstructured_inference_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unstructured_inference"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unstructured_inference"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unstructured_inference"
+ "name": "unstructured_inference",
+ "package": "unstructured_inference",
+ "version": "1.0.0",
+ "title": "مكتبة unstructured_inference للغة APL",
+ "description": "مكتبة unstructured_inference للغة APL. كلمات عربية للغة APL تلف حزمة unstructured_inference.",
+ "entry": "unstructured_inference_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unstructured_inference"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unstructured_inference"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unstructured_inference"
 }
