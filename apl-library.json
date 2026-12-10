@@ -3,7 +3,7 @@
  "package": "unstructured_inference",
  "version": "1.0.0",
  "title": "مكتبة unstructured_inference للغة APL",
- "description": "مكتبة unstructured_inference للغة APL. كلمات عربية للغة APL تلف حزمة unstructured_inference.",
+ "description": "استنتاج بنية المستندات بالنماذج المدرّبة بأسماء عربية: التخطيط والصناديق.",
  "entry": "unstructured_inference_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
