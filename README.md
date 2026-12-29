@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة unstructured_inference للغة APL
 
 مكتبة unstructured_inference للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unstructured_inference`.
